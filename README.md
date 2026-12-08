@@ -64,4 +64,4 @@ git clone https://github.com/ChinHeng/RecruitVerify.git
 
 ## Team
 
-Team **REDCIPHER** (D16)
+Team **REDCIPHER**
