@@ -41,6 +41,8 @@ Re-edited versions of videos 01, 02 and 11 are in [`media/videos/re-edited/`](me
 RecruitVerify/
 ├── README.md
 ├── docs/
+│   ├── checkpoints/
+│   │   └── checkpoint-1…4-cover-sheet.pdf  # Cover sheets for checkpoints 1–4
 │   ├── demo/
 │   │   └── demo-narration-script.md        # Narration script for the PoC demo video
 │   ├── presentation/
